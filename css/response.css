@@ -1,0 +1,58 @@
+@media (min-width: 768px) {
+  .skills li {
+    width: 112px;
+  }
+
+  .skills img {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+@media (min-width: 1200px) {
+  main {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1920px) {
+  body {
+    font-size: 18px;
+  }
+
+  main {
+    max-width: 1200px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  header {
+    padding-block: 56px 16px;
+  }
+
+  header img {
+    width: 110px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .skills li {
+    transition: none;
+  }
+}
+
+@media print {
+  .theme-toggle,
+  .contact-button {
+    display: none;
+  }
+
+  body {
+    color: #000000;
+    background: #ffffff;
+  }
+}
